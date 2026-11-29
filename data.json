@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T12:05:01.679149+00:00",
+  "last_updated": "2026-11-29T12:05:01.134907+00:00",
   "entries": [
     {
       "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
@@ -128,22 +128,13 @@
       ]
     },
     {
-      "title": "Dell and HPE both say they\u2019ve become \u2018different companies\u2019",
-      "source": "The Register",
-      "published": "Wed, 25 Nov 2026 01:17:30 +0000",
-      "link": "https://www.theregister.com/systems/2026/11/25/dell-and-hpe-both-say-theyve-become-different-companies/5312003",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "AI godfather Yann LeCun torches Anthropic CEO over AI gatekeeping",
-      "source": "The Register",
-      "published": "Tue, 24 Nov 2026 20:57:08 +0000",
-      "link": "https://www.theregister.com/ai-and-ml/2026/11/24/ai-godfather-yann-lecun-torches-anthropic-ceo-over-ai-gatekeeping/5311986",
+      "title": "Copilot Runs on Raspberry Pi, And This Time It\u2019s Local",
+      "source": "Hackaday",
+      "published": "Sun, 29 Nov 2026 03:00:34 +0000",
+      "link": "https://hackaday.com/2026/11/28/copilot-runs-on-raspberry-pi-and-this-time-its-local/",
       "matched_keywords": [
         "AI",
-        "Anthropic"
+        "model"
       ]
     }
   ]
