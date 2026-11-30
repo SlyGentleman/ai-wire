@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T12:05:01.134907+00:00",
+  "last_updated": "2026-11-30T12:05:01.714601+00:00",
   "entries": [
     {
       "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
@@ -53,6 +53,24 @@
       "link": "https://arstechnica.com/security/2026/10/anthropic-vs-code-extension-on-cursor-backdoored-for-nearly-12-hours/",
       "matched_keywords": [
         "Anthropic"
+      ]
+    },
+    {
+      "title": "Jensen's 11-day vacation woke people up to the fragility of the AI industry",
+      "source": "The Register",
+      "published": "Mon, 30 Nov 2026 10:15:00 +0000",
+      "link": "https://www.theregister.com/ai-and-ml/2026/11/30/jensens-11-day-vacation-woke-people-up-to-the-fragility-of-the-ai-industry/5312215",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Chinese giants use only local tech on best open-weight model to date",
+      "source": "The Register",
+      "published": "Mon, 30 Nov 2026 00:09:45 +0000",
+      "link": "https://www.theregister.com/ai-and-ml/2026/11/30/chinese-giants-use-only-local-tech-on-best-open-weight-model-to-date/5313239",
+      "matched_keywords": [
+        "model"
       ]
     },
     {
@@ -125,16 +143,6 @@
       "link": "https://www.theregister.com/devops/2026/11/25/jetbrains-finds-agents-may-cheat-with-open-source/5311999",
       "matched_keywords": [
         "AI"
-      ]
-    },
-    {
-      "title": "Copilot Runs on Raspberry Pi, And This Time It\u2019s Local",
-      "source": "Hackaday",
-      "published": "Sun, 29 Nov 2026 03:00:34 +0000",
-      "link": "https://hackaday.com/2026/11/28/copilot-runs-on-raspberry-pi-and-this-time-its-local/",
-      "matched_keywords": [
-        "AI",
-        "model"
       ]
     }
   ]
