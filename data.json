@@ -1,6 +1,15 @@
 {
-  "last_updated": "2026-11-30T12:05:01.714601+00:00",
+  "last_updated": "2026-12-01T12:05:01.526593+00:00",
   "entries": [
+    {
+      "title": "Amazon takes another shot at productivity software, this time with AI agents",
+      "source": "Ars Technica",
+      "published": "Mon, 30 Nov 2026 20:13:36 +0000",
+      "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
     {
       "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
       "source": "Ars Technica",
@@ -56,6 +65,89 @@
       ]
     },
     {
+      "title": "UK ministers blame AI-assisted hackers for benefits system meltdown",
+      "source": "The Register",
+      "published": "Tue, 01 Dec 2026 11:00:00 +0000",
+      "link": "https://www.theregister.com/public-sector/2026/12/01/uk-ministers-blame-ai-assisted-hackers-for-benefits-system-meltdown/5313605",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "AI won't kill open source. It'll just work the maintainers into the ground",
+      "source": "The Register",
+      "published": "Tue, 01 Dec 2026 10:15:00 +0000",
+      "link": "https://www.theregister.com/columnists/2026/12/01/ai-wont-kill-open-source-itll-just-work-the-maintainers-into-the-ground/5313261",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Phew! AI hasn\u2019t broken encryption and thrown the world into chaos",
+      "source": "The Register",
+      "published": "Tue, 01 Dec 2026 04:19:46 +0000",
+      "link": "https://www.theregister.com/security/2026/12/01/phew-ai-hasnt-broken-encryption-and-thrown-the-world-into-chaos/5313561",
+      "matched_keywords": [
+        "AI",
+        "Anthropic"
+      ]
+    },
+    {
+      "title": "ARTEX may be dangerous, but it's also dumb enough to hack itself",
+      "source": "The Register",
+      "published": "Mon, 30 Nov 2026 21:28:18 +0000",
+      "link": "https://www.theregister.com/security/2026/11/30/artex-may-be-dangerous-but-its-also-dumb-enough-to-hack-itself/5313498",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Malware devs weaponize tool that hinders AI-assisted reverse engineering",
+      "source": "The Register",
+      "published": "Mon, 30 Nov 2026 20:32:07 +0000",
+      "link": "https://www.theregister.com/security/2026/11/30/malware-devs-weaponize-tool-that-hinders-ai-assisted-reverse-engineering/5313478",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Nvidia cracks down on Chinese chip smuggling with new GPU tracking mandate",
+      "source": "The Register",
+      "published": "Mon, 30 Nov 2026 19:58:00 +0000",
+      "link": "https://www.theregister.com/public-sector/2026/11/30/nvidia-cracks-down-on-chinese-chip-smuggling-with-new-gpu-tracking-mandate/5313464",
+      "matched_keywords": [
+        "GPU",
+        "Nvidia"
+      ]
+    },
+    {
+      "title": "Token seller proposes encrypting your AI prompts so nobody can read them",
+      "source": "The Register",
+      "published": "Mon, 30 Nov 2026 19:28:00 +0000",
+      "link": "https://www.theregister.com/ai-and-ml/2026/11/30/token-seller-proposes-encrypting-your-ai-prompts-so-nobody-can-read-them/5313448",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Siri AI will start regurgitating news articles from major publishers",
+      "source": "The Register",
+      "published": "Mon, 30 Nov 2026 18:31:48 +0000",
+      "link": "https://www.theregister.com/ai-and-ml/2026/11/30/siri-ai-will-start-regurgitating-news-articles-from-major-publishers/5313439",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "AI barely dents mobile traffic as Ericsson warns of heavier demands ahead",
+      "source": "The Register",
+      "published": "Mon, 30 Nov 2026 15:30:00 +0000",
+      "link": "https://www.theregister.com/networks/2026/11/30/ai-barely-dents-mobile-traffic-as-ericsson-warns-of-heavier-demands-ahead/5313321",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
       "title": "Jensen's 11-day vacation woke people up to the fragility of the AI industry",
       "source": "The Register",
       "published": "Mon, 30 Nov 2026 10:15:00 +0000",
@@ -65,10 +157,10 @@
       ]
     },
     {
-      "title": "Chinese giants use only local tech on best open-weight model to date",
+      "title": "Chinese giants reveal best open-weight model they've made with only local hardware",
       "source": "The Register",
       "published": "Mon, 30 Nov 2026 00:09:45 +0000",
-      "link": "https://www.theregister.com/ai-and-ml/2026/11/30/chinese-giants-use-only-local-tech-on-best-open-weight-model-to-date/5313239",
+      "link": "https://www.theregister.com/ai-and-ml/2026/11/30/chinese-giants-reveal-best-open-weight-model-theyve-made-with-only-local-hardware/5313239",
       "matched_keywords": [
         "model"
       ]
@@ -119,30 +211,13 @@
       ]
     },
     {
-      "title": "India\u2019s government ponders cradle to grave AI oversight",
-      "source": "The Register",
-      "published": "Thu, 26 Nov 2026 03:42:56 +0000",
-      "link": "https://www.theregister.com/public-sector/2026/11/26/indias-government-ponders-cradle-to-grave-ai-oversight/5312275",
+      "title": "Reading Jeep ECUs With AI And Arduino",
+      "source": "Hackaday",
+      "published": "Tue, 01 Dec 2026 06:00:43 +0000",
+      "link": "https://hackaday.com/2026/11/30/reading-jeep-ecus-with-ai-and-arduino/",
       "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "HP sees premium-priced AI PCs as its meal ticket in a shrinking market",
-      "source": "The Register",
-      "published": "Wed, 25 Nov 2026 17:00:00 +0000",
-      "link": "https://www.theregister.com/personal-tech/2026/11/25/hp-sees-premium-priced-ai-pcs-as-its-meal-ticket-in-a-shrinking-market/5312174",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "JetBrains finds agents may cheat with open source",
-      "source": "The Register",
-      "published": "Wed, 25 Nov 2026 14:07:00 +0000",
-      "link": "https://www.theregister.com/devops/2026/11/25/jetbrains-finds-agents-may-cheat-with-open-source/5311999",
-      "matched_keywords": [
-        "AI"
+        "AI",
+        "ai"
       ]
     }
   ]
