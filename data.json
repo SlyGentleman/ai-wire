@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T12:05:01.227912+00:00",
+  "last_updated": "2026-12-04T12:05:01.755801+00:00",
   "entries": [
     {
       "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
@@ -60,6 +60,115 @@
       "source": "Ars Technica",
       "published": "Fri, 06 Nov 2026 20:56:41 +0000",
       "link": "https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "HPE Hybrid Cloud biz burns through quarterly AI budget in a month",
+      "source": "The Register",
+      "published": "Fri, 04 Dec 2026 09:30:00 +0000",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/04/hpe-hybrid-cloud-biz-burns-through-quarterly-ai-budget-in-a-month/5314206",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Jensen Huang did not wear a leather jacket for his Senate roasting",
+      "source": "The Register",
+      "published": "Fri, 04 Dec 2026 08:01:00 +0000",
+      "link": "https://www.theregister.com/legal/2026/12/04/jensen-huang-did-not-wear-a-leather-jacket-for-his-senate-roasting/5314486",
+      "matched_keywords": [
+        "Nvidia"
+      ]
+    },
+    {
+      "title": "Australian university and ad agency create a font AI can\u2019t read",
+      "source": "The Register",
+      "published": "Fri, 04 Dec 2026 00:15:44 +0000",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/04/australian-university-and-ad-agency-create-a-font-ai-cant-read/5314475",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Upgrading encryption is Y2K without a deadline \u2013 but even more painful",
+      "source": "The Register",
+      "published": "Thu, 03 Dec 2026 22:51:23 +0000",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/03/upgrading-encryption-is-y2k-without-a-deadline-but-even-more-painful/5314456",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Block exec vetted tech fellows by giving them a bunch of AI tokens and telling them to go to town",
+      "source": "The Register",
+      "published": "Thu, 03 Dec 2026 21:55:37 +0000",
+      "link": "https://www.theregister.com/devops/2026/12/03/block-exec-vetted-tech-fellows-by-giving-them-a-bunch-of-ai-tokens-and-telling-them-to-go-to-town/5314426",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "CPU collab releases sovereign server for European AI",
+      "source": "The Register",
+      "published": "Thu, 03 Dec 2026 20:27:32 +0000",
+      "link": "https://www.theregister.com/systems/2026/12/03/cpu-collab-releases-sovereign-server-for-european-ai/5314408",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Nvidia ransomed again, crew claims execs didn\u2019t care",
+      "source": "The Register",
+      "published": "Thu, 03 Dec 2026 20:07:51 +0000",
+      "link": "https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398",
+      "matched_keywords": [
+        "Nvidia"
+      ]
+    },
+    {
+      "title": "AWS gives AI coding agents their own PostgreSQL playgrounds",
+      "source": "The Register",
+      "published": "Thu, 03 Dec 2026 18:48:00 +0000",
+      "link": "https://www.theregister.com/databases/2026/12/03/aws-gives-ai-coding-agents-their-own-postgresql-playgrounds/5314246",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "For my next party trick, I'll prove I, Qwen, read minds",
+      "source": "The Register",
+      "published": "Thu, 03 Dec 2026 17:51:35 +0000",
+      "link": "https://www.theregister.com/science/2026/12/03/for-my-next-party-trick-ill-prove-i-qwen-read-minds/5314373",
+      "matched_keywords": [
+        "AI",
+        "model"
+      ]
+    },
+    {
+      "title": "PC and phone buyers face another two years of memory misery",
+      "source": "The Register",
+      "published": "Thu, 03 Dec 2026 17:05:00 +0000",
+      "link": "https://www.theregister.com/personal-tech/2026/12/03/pc-and-phone-buyers-face-another-two-years-of-memory-misery/5314342",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Amazon watched AI agent complete a 94-action intrusion attempt in 12.7 minutes",
+      "source": "The Register",
+      "published": "Thu, 03 Dec 2026 16:30:00 +0000",
+      "link": "https://www.theregister.com/security/2026/12/03/amazon-watched-ai-agent-complete-a-94-action-intrusion-attempt-in-127-minutes/5314115",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "New Survey Data Confirms It: VMs Are More Essential Than Ever in the Age of Agentic AI",
+      "source": "The Register",
+      "published": "Thu, 03 Dec 2026 16:00:00 +0000",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/03/partner-content-new-survey-data-confirms-it-vms-are-more-essential-than-ever-in-the-age-of-agentic-ai/5312528",
       "matched_keywords": [
         "AI"
       ]
@@ -142,154 +251,6 @@
       "source": "The Register",
       "published": "Wed, 02 Dec 2026 17:34:45 +0000",
       "link": "https://www.theregister.com/science/2026/12/02/scientists-enlisted-gamers-to-help-uncover-gut-disease-links-in-poop-data/5314038",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Microsoft will now sell you Copilot without the 365 baggage",
-      "source": "The Register",
-      "published": "Wed, 02 Dec 2026 13:29:00 +0000",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/02/microsoft-will-now-sell-you-copilot-without-the-365-baggage/5313973",
-      "matched_keywords": [
-        "Google"
-      ]
-    },
-    {
-      "title": "Oxford University Press crowns 'slopaganda' its 2026 Word of the Year",
-      "source": "The Register",
-      "published": "Wed, 02 Dec 2026 09:31:00 +0000",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/02/oxford-university-press-crowns-slopaganda-its-2026-word-of-the-year/5313688",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Huawei Cloud starts renting its flagship GPU clusters to the world",
-      "source": "The Register",
-      "published": "Wed, 02 Dec 2026 01:45:10 +0000",
-      "link": "https://www.theregister.com/off-prem/2026/12/02/huawei-cloud-starts-renting-its-flagship-gpu-clusters-to-the-world/5313893",
-      "matched_keywords": [
-        "GPU",
-        "Nvidia"
-      ]
-    },
-    {
-      "title": "Amazon is back in the LLM race with open-weights Ergo",
-      "source": "The Register",
-      "published": "Wed, 02 Dec 2026 00:19:27 +0000",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/02/amazon-is-back-in-the-llm-race-with-open-weights-ergo/5313855",
-      "matched_keywords": [
-        "LLM"
-      ]
-    },
-    {
-      "title": "OpenAI's latest models compromised a network simulation without human help or a built-in flaw",
-      "source": "The Register",
-      "published": "Tue, 01 Dec 2026 23:38:28 +0000",
-      "link": "https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838",
-      "matched_keywords": [
-        "OpenAI"
-      ]
-    },
-    {
-      "title": "Nvidia signs on to Elon Musk\u2019s space datacenter pipe dream",
-      "source": "The Register",
-      "published": "Tue, 01 Dec 2026 21:02:49 +0000",
-      "link": "https://www.theregister.com/off-prem/2026/12/01/nvidia-signs-on-to-elon-musks-space-datacenter-pipe-dream/5313789",
-      "matched_keywords": [
-        "Nvidia"
-      ]
-    },
-    {
-      "title": "CrowdGPT invites everyone to pitch in GPU cycles for its AI barn-raising project",
-      "source": "The Register",
-      "published": "Tue, 01 Dec 2026 20:17:55 +0000",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/01/crowdgpt-invites-everyone-to-pitch-in-gpu-cycles-for-its-ai-barn-raising-project/5313783",
-      "matched_keywords": [
-        "AI",
-        "GPU"
-      ]
-    },
-    {
-      "title": "CISA warns of 'numerous' AI attacks on US government, critical infrastructure systems",
-      "source": "The Register",
-      "published": "Tue, 01 Dec 2026 19:15:38 +0000",
-      "link": "https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Faced with AI agent quack-up, AWS embraces Duck",
-      "source": "The Register",
-      "published": "Tue, 01 Dec 2026 18:03:35 +0000",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/01/faced-with-ai-agent-quack-up-aws-embraces-duck/5313745",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Canada joins UK, European Commission, 'fesses up to being pwned by AI-enabled attackers",
-      "source": "The Register",
-      "published": "Tue, 01 Dec 2026 17:23:00 +0000",
-      "link": "https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "HPE gives private AI agents tighter reins and a spending limit",
-      "source": "The Register",
-      "published": "Tue, 01 Dec 2026 15:45:00 +0000",
-      "link": "https://www.theregister.com/on-prem/2026/12/01/hpe-gives-private-ai-agents-tighter-reins-and-a-spending-limit/5313652",
-      "matched_keywords": [
-        "AI",
-        "GPU",
-        "Model"
-      ]
-    },
-    {
-      "title": "UK prime minister urges global safeguards against losing control of AI",
-      "source": "The Register",
-      "published": "Tue, 01 Dec 2026 13:14:00 +0000",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/01/uk-prime-minister-urges-global-safeguards-against-losing-control-of-ai/5313631",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "UK ministers blame AI-assisted hackers for benefits system meltdown",
-      "source": "The Register",
-      "published": "Tue, 01 Dec 2026 11:00:00 +0000",
-      "link": "https://www.theregister.com/public-sector/2026/12/01/uk-ministers-blame-ai-assisted-hackers-for-benefits-system-meltdown/5313605",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "AI won't kill open source. It'll just work the maintainers into the ground",
-      "source": "The Register",
-      "published": "Tue, 01 Dec 2026 10:15:00 +0000",
-      "link": "https://www.theregister.com/columnists/2026/12/01/ai-wont-kill-open-source-itll-just-work-the-maintainers-into-the-ground/5313261",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "The Terminal Browser You Always Wanted, But For The Wrong Reason",
-      "source": "Hackaday",
-      "published": "Thu, 03 Dec 2026 12:00:31 +0000",
-      "link": "https://hackaday.com/2026/12/03/the-terminal-browser-you-always-wanted-but-for-the-wrong-reason/",
-      "matched_keywords": [
-        "google"
-      ]
-    },
-    {
-      "title": "Railway Mania As A Cautionary Tale",
-      "source": "Hackaday",
-      "published": "Wed, 02 Dec 2026 18:00:18 +0000",
-      "link": "https://hackaday.com/2026/12/02/railway-mania-as-a-cautionary-tale/",
       "matched_keywords": [
         "AI"
       ]
