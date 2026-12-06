@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T12:05:01.547062+00:00",
+  "last_updated": "2026-12-06T12:05:01.401520+00:00",
   "entries": [
     {
       "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
@@ -60,6 +60,15 @@
       "source": "Ars Technica",
       "published": "Fri, 06 Nov 2026 20:56:41 +0000",
       "link": "https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Lisp machines refuse to stay consigned to the parentheses of history",
+      "source": "The Register",
+      "published": "Sun, 06 Dec 2026 11:45:00 +0000",
+      "link": "https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377",
       "matched_keywords": [
         "AI"
       ]
@@ -234,15 +243,6 @@
       "source": "The Register",
       "published": "Thu, 03 Dec 2026 11:46:00 +0000",
       "link": "https://www.theregister.com/public-sector/2026/12/03/uk-social-security-system-restores-universal-credit-but-cyberattack-recovery-drags-on/5314203",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "HPE\u2019s X10000 context graph gives AI agents a place to look",
-      "source": "The Register",
-      "published": "Thu, 03 Dec 2026 09:00:00 +0000",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/03/partner-content-hpes-x10000-context-graph-gives-ai-agents-a-place-to-look/5312621",
       "matched_keywords": [
         "AI"
       ]
