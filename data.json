@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T12:05:01.401520+00:00",
+  "last_updated": "2026-12-07T12:05:01.711951+00:00",
   "entries": [
     {
       "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
@@ -60,6 +60,33 @@
       "source": "Ars Technica",
       "published": "Fri, 06 Nov 2026 20:56:41 +0000",
       "link": "https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Airbus builds a 'Plan B' for the day AI stops being cheap",
+      "source": "The Register",
+      "published": "Mon, 07 Dec 2026 11:00:00 +0000",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/07/airbus-builds-a-plan-b-for-the-day-ai-stops-being-cheap/5314655",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Power isn't enough \u2014 the shift to AI inference means enterprises need to focus on maximum efficiency",
+      "source": "The Register",
+      "published": "Mon, 07 Dec 2026 09:00:00 +0000",
+      "link": "https://www.theregister.com/on-prem/2026/12/07/sponsored-power-isnt-enough-the-shift-to-ai-inference-means-enterprises-need-to-focus-on-maximum-efficiency/5314579",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Infosys founder says not hiring entry-level staff due to AI is a business-killer",
+      "source": "The Register",
+      "published": "Mon, 07 Dec 2026 00:32:33 +0000",
+      "link": "https://www.theregister.com/channel/2026/12/07/infosys-founder-says-not-hiring-entry-level-staff-due-to-ai-is-a-business-killer/5314871",
       "matched_keywords": [
         "AI"
       ]
@@ -230,21 +257,12 @@
       ]
     },
     {
-      "title": "New Survey Data Confirms It: VMs Are More Essential Than Ever in the Age of Agentic AI",
-      "source": "The Register",
-      "published": "Thu, 03 Dec 2026 16:00:00 +0000",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/03/partner-content-new-survey-data-confirms-it-vms-are-more-essential-than-ever-in-the-age-of-agentic-ai/5312528",
+      "title": "3D Puzzle Game for C64 Uses Every Optimization There Is",
+      "source": "Hackaday",
+      "published": "Sun, 06 Dec 2026 15:00:00 +0000",
+      "link": "https://hackaday.com/2026/12/06/3d-puzzle-game-for-c64-uses-every-optimization-there-is/",
       "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "<span class=\"t44\">UK social security system</span> restores Universal Credit, but cyberattack recovery drags on",
-      "source": "The Register",
-      "published": "Thu, 03 Dec 2026 11:46:00 +0000",
-      "link": "https://www.theregister.com/public-sector/2026/12/03/uk-social-security-system-restores-universal-credit-but-cyberattack-recovery-drags-on/5314203",
-      "matched_keywords": [
-        "AI"
+        "LLM"
       ]
     }
   ]
