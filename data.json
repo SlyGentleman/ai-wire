@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T12:05:01.711951+00:00",
+  "last_updated": "2026-12-08T12:05:01.577914+00:00",
   "entries": [
     {
       "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
@@ -60,6 +60,88 @@
       "source": "Ars Technica",
       "published": "Fri, 06 Nov 2026 20:56:41 +0000",
       "link": "https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Korea\u2019s national AI datacenter cracked through an insecure Nvidia driver",
+      "source": "The Register",
+      "published": "Tue, 08 Dec 2026 01:44:54 +0000",
+      "link": "https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179",
+      "matched_keywords": [
+        "AI",
+        "Nvidia"
+      ]
+    },
+    {
+      "title": "Claude likes to silently change your contracts",
+      "source": "The Register",
+      "published": "Mon, 07 Dec 2026 23:52:05 +0000",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
+      "matched_keywords": [
+        "Anthropic"
+      ]
+    },
+    {
+      "title": "Now we\u2019re starting to see AI bots fake sign-in credentials after learning from past attacks",
+      "source": "The Register",
+      "published": "Mon, 07 Dec 2026 22:38:15 +0000",
+      "link": "https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "AI giants try to solve problem of too many agent standards by creating yet another standards group",
+      "source": "The Register",
+      "published": "Mon, 07 Dec 2026 21:47:42 +0000",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/07/ai-giants-try-to-solve-problem-of-too-many-agent-standards-by-creating-yet-another-standards-group/5315144",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Fujitsu's new LLM architecture promises 10x speedup for context-heavy tasks",
+      "source": "The Register",
+      "published": "Mon, 07 Dec 2026 20:36:00 +0000",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/07/fujitsus-new-llm-architecture-promises-10x-speedup-for-context-heavy-tasks/5315120",
+      "matched_keywords": [
+        "LLM"
+      ]
+    },
+    {
+      "title": "Google pays $75K bounty for executing code in feedback forms",
+      "source": "The Register",
+      "published": "Mon, 07 Dec 2026 20:03:00 +0000",
+      "link": "https://www.theregister.com/security/2026/12/07/google-pays-75k-bounty-for-executing-code-in-feedback-forms/5315091",
+      "matched_keywords": [
+        "Google"
+      ]
+    },
+    {
+      "title": "Raising the stakes: Why trusted, action-grade data is non-negotiable for AI agents",
+      "source": "The Register",
+      "published": "Mon, 07 Dec 2026 16:00:00 +0000",
+      "link": "https://www.theregister.com/security/2026/12/07/sponsored-raising-the-stakes-why-trusted-action-grade-data-is-non-negotiable-for-ai-agents/5314650",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Google doubles API prices for Gemini coding models",
+      "source": "The Register",
+      "published": "Mon, 07 Dec 2026 15:31:00 +0000",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004",
+      "matched_keywords": [
+        "Google"
+      ]
+    },
+    {
+      "title": "Tech workers say AI means more work, more stress",
+      "source": "The Register",
+      "published": "Mon, 07 Dec 2026 14:00:00 +0000",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/07/tech-workers-say-ai-means-more-work-more-stress/5314817",
       "matched_keywords": [
         "AI"
       ]
@@ -154,115 +236,6 @@
       "link": "https://www.theregister.com/cyber-crime/2026/12/04/ai-wielding-crooks-help-themselves-to-doordash-user-data/5314694",
       "matched_keywords": [
         "AI"
-      ]
-    },
-    {
-      "title": "HPE Hybrid Cloud biz burns through quarterly AI budget in a month",
-      "source": "The Register",
-      "published": "Fri, 04 Dec 2026 09:30:00 +0000",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/04/hpe-hybrid-cloud-biz-burns-through-quarterly-ai-budget-in-a-month/5314206",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Jensen Huang did not wear a leather jacket for his Senate roasting",
-      "source": "The Register",
-      "published": "Fri, 04 Dec 2026 08:01:00 +0000",
-      "link": "https://www.theregister.com/legal/2026/12/04/jensen-huang-did-not-wear-a-leather-jacket-for-his-senate-roasting/5314486",
-      "matched_keywords": [
-        "Nvidia"
-      ]
-    },
-    {
-      "title": "Australian university and ad agency create a font AI can\u2019t read",
-      "source": "The Register",
-      "published": "Fri, 04 Dec 2026 00:15:44 +0000",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/04/australian-university-and-ad-agency-create-a-font-ai-cant-read/5314475",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Upgrading encryption is Y2K without a deadline \u2013 but even more painful",
-      "source": "The Register",
-      "published": "Thu, 03 Dec 2026 22:51:23 +0000",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/03/upgrading-encryption-is-y2k-without-a-deadline-but-even-more-painful/5314456",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Block exec vetted tech fellows by giving them a bunch of AI tokens and telling them to go to town",
-      "source": "The Register",
-      "published": "Thu, 03 Dec 2026 21:55:37 +0000",
-      "link": "https://www.theregister.com/devops/2026/12/03/block-exec-vetted-tech-fellows-by-giving-them-a-bunch-of-ai-tokens-and-telling-them-to-go-to-town/5314426",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "CPU collab releases sovereign server for European AI",
-      "source": "The Register",
-      "published": "Thu, 03 Dec 2026 20:27:32 +0000",
-      "link": "https://www.theregister.com/systems/2026/12/03/cpu-collab-releases-sovereign-server-for-european-ai/5314408",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Nvidia ransomed again, crew claims execs didn\u2019t care",
-      "source": "The Register",
-      "published": "Thu, 03 Dec 2026 20:07:51 +0000",
-      "link": "https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398",
-      "matched_keywords": [
-        "Nvidia"
-      ]
-    },
-    {
-      "title": "AWS gives AI coding agents their own PostgreSQL playgrounds",
-      "source": "The Register",
-      "published": "Thu, 03 Dec 2026 18:48:00 +0000",
-      "link": "https://www.theregister.com/databases/2026/12/03/aws-gives-ai-coding-agents-their-own-postgresql-playgrounds/5314246",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "For my next party trick, I'll prove I, Qwen, read minds",
-      "source": "The Register",
-      "published": "Thu, 03 Dec 2026 17:51:35 +0000",
-      "link": "https://www.theregister.com/science/2026/12/03/for-my-next-party-trick-ill-prove-i-qwen-read-minds/5314373",
-      "matched_keywords": [
-        "AI",
-        "model"
-      ]
-    },
-    {
-      "title": "PC and phone buyers face another two years of memory misery",
-      "source": "The Register",
-      "published": "Thu, 03 Dec 2026 17:05:00 +0000",
-      "link": "https://www.theregister.com/personal-tech/2026/12/03/pc-and-phone-buyers-face-another-two-years-of-memory-misery/5314342",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Amazon watched AI agent complete a 94-action intrusion attempt in 12.7 minutes",
-      "source": "The Register",
-      "published": "Thu, 03 Dec 2026 16:30:00 +0000",
-      "link": "https://www.theregister.com/security/2026/12/03/amazon-watched-ai-agent-complete-a-94-action-intrusion-attempt-in-127-minutes/5314115",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "3D Puzzle Game for C64 Uses Every Optimization There Is",
-      "source": "Hackaday",
-      "published": "Sun, 06 Dec 2026 15:00:00 +0000",
-      "link": "https://hackaday.com/2026/12/06/3d-puzzle-game-for-c64-uses-every-optimization-there-is/",
-      "matched_keywords": [
-        "LLM"
       ]
     }
   ]
