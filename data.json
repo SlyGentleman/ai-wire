@@ -1,6 +1,15 @@
 {
-  "last_updated": "2026-12-08T12:05:01.577914+00:00",
+  "last_updated": "2026-12-09T12:05:01.863487+00:00",
   "entries": [
+    {
+      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+      "source": "Ars Technica",
+      "published": "Tue, 08 Dec 2026 19:44:47 +0000",
+      "link": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
     {
       "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
       "source": "Ars Technica",
@@ -60,6 +69,90 @@
       "source": "Ars Technica",
       "published": "Fri, 06 Nov 2026 20:56:41 +0000",
       "link": "https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "No more application data silos: Everpure outlines the secret to data management success",
+      "source": "The Register",
+      "published": "Wed, 09 Dec 2026 09:00:00 +0000",
+      "link": "https://www.theregister.com/ai-ml/2026/12/09/sponsored-no-more-application-data-silos-everpure-outlines-the-secret-to-data-management-success/5315482",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "AI may have become dangerously radioactive, Microsoft president warns",
+      "source": "The Register",
+      "published": "Wed, 09 Dec 2026 01:55:55 +0000",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/09/ai-may-have-become-dangerously-radioactive-microsoft-president-warns/5315457",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Disgruntled Claude user gins up benchmark to nab nerfing AIs",
+      "source": "The Register",
+      "published": "Tue, 08 Dec 2026 23:50:58 +0000",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/08/disgruntled-claude-user-gins-up-benchmark-to-nab-nerfing-ais/5315398",
+      "matched_keywords": [
+        "Anthropic",
+        "benchmark"
+      ]
+    },
+    {
+      "title": "Anthropic forbids Claude from being used to conjure hostile math",
+      "source": "The Register",
+      "published": "Tue, 08 Dec 2026 23:42:50 +0000",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/08/anthropic-forbids-claude-from-being-used-to-conjure-hostile-math/5315434",
+      "matched_keywords": [
+        "Anthropic"
+      ]
+    },
+    {
+      "title": "DoJ adds Megaspeed associate to Supermicro chip smuggling case",
+      "source": "The Register",
+      "published": "Tue, 08 Dec 2026 20:11:00 +0000",
+      "link": "https://www.theregister.com/legal/2026/12/08/doj-adds-megaspeed-associate-to-supermicro-chip-smuggling-case/5315388",
+      "matched_keywords": [
+        "GPU",
+        "Nvidia"
+      ]
+    },
+    {
+      "title": "SQLite 3.55.0 ends the database's entirely human-written run",
+      "source": "The Register",
+      "published": "Tue, 08 Dec 2026 18:15:00 +0000",
+      "link": "https://www.theregister.com/databases/2026/12/08/sqlite-3550-ends-the-databases-entirely-human-written-run/5315367",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Fortra pulls Cobalt Strike licenses after suspected AI-powered intrusion",
+      "source": "The Register",
+      "published": "Tue, 08 Dec 2026 16:46:00 +0000",
+      "link": "https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "AI companies are trying to avoid scrutiny by banning benchmark tests",
+      "source": "The Register",
+      "published": "Tue, 08 Dec 2026 16:00:00 +0000",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/08/ai-companies-are-trying-to-avoid-scrutiny-by-banning-benchmark-tests/5315175",
+      "matched_keywords": [
+        "AI",
+        "benchmark"
+      ]
+    },
+    {
+      "title": "Alpine Linux gives the all clear for AI-assisted code",
+      "source": "The Register",
+      "published": "Tue, 08 Dec 2026 12:29:00 +0000",
+      "link": "https://www.theregister.com/os-platforms/2026/12/08/alpine-linux-gives-the-all-clear-for-ai-assisted-code/5315100",
       "matched_keywords": [
         "AI"
       ]
@@ -160,80 +253,6 @@
       "source": "The Register",
       "published": "Mon, 07 Dec 2026 09:00:00 +0000",
       "link": "https://www.theregister.com/on-prem/2026/12/07/sponsored-power-isnt-enough-the-shift-to-ai-inference-means-enterprises-need-to-focus-on-maximum-efficiency/5314579",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Infosys founder says not hiring entry-level staff due to AI is a business-killer",
-      "source": "The Register",
-      "published": "Mon, 07 Dec 2026 00:32:33 +0000",
-      "link": "https://www.theregister.com/channel/2026/12/07/infosys-founder-says-not-hiring-entry-level-staff-due-to-ai-is-a-business-killer/5314871",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Lisp machines refuse to stay consigned to the parentheses of history",
-      "source": "The Register",
-      "published": "Sun, 06 Dec 2026 11:45:00 +0000",
-      "link": "https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "MPs probe the price of Britain's AI infrastructure ambitions",
-      "source": "The Register",
-      "published": "Sat, 05 Dec 2026 09:24:00 +0000",
-      "link": "https://www.theregister.com/on-prem/2026/12/05/mps-probe-the-price-of-britains-ai-infrastructure-ambitions/5314647",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Researchers try and pin down exactly how fickle AI is with its changing answers",
-      "source": "The Register",
-      "published": "Fri, 04 Dec 2026 20:46:21 +0000",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/04/researchers-try-and-pin-down-exactly-how-fickle-ai-is-with-its-changing-answers/5314777",
-      "matched_keywords": [
-        "AI",
-        "benchmark"
-      ]
-    },
-    {
-      "title": "Latest brain-reading LLM can see into your mind's eye with startling accuracy",
-      "source": "The Register",
-      "published": "Fri, 04 Dec 2026 18:03:45 +0000",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/04/latest-brain-reading-llm-can-see-into-your-minds-eye-with-startling-accuracy/5314721",
-      "matched_keywords": [
-        "LLM",
-        "Model"
-      ]
-    },
-    {
-      "title": "Google, Mozilla kicking out P-256 in wake of mystery cryptographic algo weakness",
-      "source": "The Register",
-      "published": "Fri, 04 Dec 2026 17:02:00 +0000",
-      "link": "https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707",
-      "matched_keywords": [
-        "Google"
-      ]
-    },
-    {
-      "title": "Your coding agents are burying you in pull requests. Now what?",
-      "source": "The Register",
-      "published": "Fri, 04 Dec 2026 16:00:00 +0000",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/04/partner-content-your-coding-agents-are-burying-you-in-pull-requests-now-what/5312571",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "AI-wielding crooks help themselves to DoorDash user data",
-      "source": "The Register",
-      "published": "Fri, 04 Dec 2026 14:46:00 +0000",
-      "link": "https://www.theregister.com/cyber-crime/2026/12/04/ai-wielding-crooks-help-themselves-to-doordash-user-data/5314694",
       "matched_keywords": [
         "AI"
       ]
