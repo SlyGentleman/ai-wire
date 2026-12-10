@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T12:05:01.863487+00:00",
+  "last_updated": "2026-12-10T12:05:01.739206+00:00",
   "entries": [
     {
       "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
@@ -69,6 +69,97 @@
       "source": "Ars Technica",
       "published": "Fri, 06 Nov 2026 20:56:41 +0000",
       "link": "https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Developer gives vintage Sun workstation a reason to boot again",
+      "source": "The Register",
+      "published": "Thu, 10 Dec 2026 11:28:00 +0000",
+      "link": "https://www.theregister.com/os-platforms/2026/12/10/developer-gives-vintage-sun-workstation-a-reason-to-boot-again/5315597",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "MPs press datacenter lobby on water, sovereignty, and local community say",
+      "source": "The Register",
+      "published": "Thu, 10 Dec 2026 10:34:00 +0000",
+      "link": "https://www.theregister.com/off-prem/2026/12/10/mps-press-datacenter-lobby-on-water-sovereignty-and-local-community-say/5315553",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Open weight models have caught up with Anthropic Mythos, which was supposed to be the end of cybersecurity",
+      "source": "The Register",
+      "published": "Thu, 10 Dec 2026 08:27:00 +0000",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/10/open-weight-models-have-caught-up-with-anthropic-mythos-which-was-supposed-to-be-the-end-of-cybersecurity/5315745",
+      "matched_keywords": [
+        "Anthropic"
+      ]
+    },
+    {
+      "title": "Broadcom thinks AI labs can\u2019t afford to run GPUs, because custom chips are more efficient",
+      "source": "The Register",
+      "published": "Thu, 10 Dec 2026 07:29:00 +0000",
+      "link": "https://www.theregister.com/systems/2026/12/10/broadcom-thinks-ai-labs-cant-afford-to-run-gpus-because-custom-chips-are-more-efficient/5315779",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Jensen Huang kissed $189 million goodbye when he quit as CEO, embraced $1 salary to return",
+      "source": "The Register",
+      "published": "Thu, 10 Dec 2026 05:27:52 +0000",
+      "link": "https://www.theregister.com/legal/2026/12/10/jensen-huang-kissed-189-million-goodbye-when-he-quit-as-ceo-embraced-1-salary-to-return/5315772",
+      "matched_keywords": [
+        "Nvidia"
+      ]
+    },
+    {
+      "title": "Nvidia blames ransomware gang's leak on third-party supplier",
+      "source": "The Register",
+      "published": "Thu, 10 Dec 2026 00:08:44 +0000",
+      "link": "https://www.theregister.com/security/2026/12/10/nvidia-blames-ransomware-gangs-leak-on-third-party-supplier/5315739",
+      "matched_keywords": [
+        "AI",
+        "Nvidia"
+      ]
+    },
+    {
+      "title": "Critical Microsoft NemesIIS bug under widespread attack just hours after disclosure",
+      "source": "The Register",
+      "published": "Wed, 09 Dec 2026 20:52:52 +0000",
+      "link": "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Most workers say babysitting AI agents is more hassle than just doing the job",
+      "source": "The Register",
+      "published": "Wed, 09 Dec 2026 17:18:49 +0000",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/09/most-workers-say-babysitting-ai-agents-is-more-hassle-than-just-doing-the-job/5315621",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "AI appetite pushes colocation revenue past $20B a quarter",
+      "source": "The Register",
+      "published": "Wed, 09 Dec 2026 16:45:00 +0000",
+      "link": "https://www.theregister.com/off-prem/2026/12/09/ai-appetite-pushes-colocation-revenue-past-20b-a-quarter/5315615",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Scale Across the New Era of AI Networking",
+      "source": "The Register",
+      "published": "Wed, 09 Dec 2026 16:00:00 +0000",
+      "link": "https://www.theregister.com/networks/2026/12/09/sponsored-scale-across-the-new-era-of-ai-networking/5314742",
       "matched_keywords": [
         "AI"
       ]
@@ -158,103 +249,12 @@
       ]
     },
     {
-      "title": "Korea\u2019s national AI datacenter cracked through an insecure Nvidia driver",
-      "source": "The Register",
-      "published": "Tue, 08 Dec 2026 01:44:54 +0000",
-      "link": "https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179",
+      "title": "AstroNav Puts RP2350 in the Nose of a Rocket",
+      "source": "Hackaday",
+      "published": "Thu, 10 Dec 2026 09:00:19 +0000",
+      "link": "https://hackaday.com/2026/12/10/astronav-puts-rp2350-in-the-nose-of-a-rocket/",
       "matched_keywords": [
-        "AI",
-        "Nvidia"
-      ]
-    },
-    {
-      "title": "Claude likes to silently change your contracts",
-      "source": "The Register",
-      "published": "Mon, 07 Dec 2026 23:52:05 +0000",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
-      "matched_keywords": [
-        "Anthropic"
-      ]
-    },
-    {
-      "title": "Now we\u2019re starting to see AI bots fake sign-in credentials after learning from past attacks",
-      "source": "The Register",
-      "published": "Mon, 07 Dec 2026 22:38:15 +0000",
-      "link": "https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "AI giants try to solve problem of too many agent standards by creating yet another standards group",
-      "source": "The Register",
-      "published": "Mon, 07 Dec 2026 21:47:42 +0000",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/07/ai-giants-try-to-solve-problem-of-too-many-agent-standards-by-creating-yet-another-standards-group/5315144",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Fujitsu's new LLM architecture promises 10x speedup for context-heavy tasks",
-      "source": "The Register",
-      "published": "Mon, 07 Dec 2026 20:36:00 +0000",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/07/fujitsus-new-llm-architecture-promises-10x-speedup-for-context-heavy-tasks/5315120",
-      "matched_keywords": [
-        "LLM"
-      ]
-    },
-    {
-      "title": "Google pays $75K bounty for executing code in feedback forms",
-      "source": "The Register",
-      "published": "Mon, 07 Dec 2026 20:03:00 +0000",
-      "link": "https://www.theregister.com/security/2026/12/07/google-pays-75k-bounty-for-executing-code-in-feedback-forms/5315091",
-      "matched_keywords": [
-        "Google"
-      ]
-    },
-    {
-      "title": "Raising the stakes: Why trusted, action-grade data is non-negotiable for AI agents",
-      "source": "The Register",
-      "published": "Mon, 07 Dec 2026 16:00:00 +0000",
-      "link": "https://www.theregister.com/security/2026/12/07/sponsored-raising-the-stakes-why-trusted-action-grade-data-is-non-negotiable-for-ai-agents/5314650",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Google doubles API prices for Gemini coding models",
-      "source": "The Register",
-      "published": "Mon, 07 Dec 2026 15:31:00 +0000",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004",
-      "matched_keywords": [
-        "Google"
-      ]
-    },
-    {
-      "title": "Tech workers say AI means more work, more stress",
-      "source": "The Register",
-      "published": "Mon, 07 Dec 2026 14:00:00 +0000",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/07/tech-workers-say-ai-means-more-work-more-stress/5314817",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Airbus builds a 'Plan B' for the day AI stops being cheap",
-      "source": "The Register",
-      "published": "Mon, 07 Dec 2026 11:00:00 +0000",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/07/airbus-builds-a-plan-b-for-the-day-ai-stops-being-cheap/5314655",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Power isn't enough \u2014 the shift to AI inference means enterprises need to focus on maximum efficiency",
-      "source": "The Register",
-      "published": "Mon, 07 Dec 2026 09:00:00 +0000",
-      "link": "https://www.theregister.com/on-prem/2026/12/07/sponsored-power-isnt-enough-the-shift-to-ai-inference-means-enterprises-need-to-focus-on-maximum-efficiency/5314579",
-      "matched_keywords": [
-        "AI"
+        "model"
       ]
     }
   ]
