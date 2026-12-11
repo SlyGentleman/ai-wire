@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T12:05:01.739206+00:00",
+  "last_updated": "2026-12-11T12:05:01.446170+00:00",
   "entries": [
     {
       "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
@@ -71,6 +71,55 @@
       "link": "https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/",
       "matched_keywords": [
         "AI"
+      ]
+    },
+    {
+      "title": "AI models often skew searches by guessing, then finding online sources that match their guesses",
+      "source": "The Register",
+      "published": "Fri, 11 Dec 2026 11:02:00 +0000",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/11/ai-models-often-skew-searches-by-guessing-then-finding-online-sources-that-match-their-guesses/5315941",
+      "matched_keywords": [
+        "AI",
+        "Anthropic",
+        "Google",
+        "OpenAI"
+      ]
+    },
+    {
+      "title": "Newly approved P802.3dj standard spins Ethernet to 1.6 terabits per second",
+      "source": "The Register",
+      "published": "Fri, 11 Dec 2026 05:57:00 +0000",
+      "link": "https://www.theregister.com/networks/2026/12/11/newly-approved-p8023dj-standard-spins-ethernet-to-16-terabits-per-second/5316002",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Nvidia won\u2019t sell GPUs to \u2018regional cloud providers\u2019 - will ship entire systems it owns instead",
+      "source": "The Register",
+      "published": "Fri, 11 Dec 2026 03:57:07 +0000",
+      "link": "https://www.theregister.com/systems/2026/12/11/nvidia-wont-sell-gpus-to-regional-cloud-providers-will-ship-entire-systems-it-owns-instead/5315995",
+      "matched_keywords": [
+        "Nvidia"
+      ]
+    },
+    {
+      "title": "Pour one out for TensorFlow as Google stops working on its groundbreaking ML library",
+      "source": "The Register",
+      "published": "Thu, 10 Dec 2026 23:26:11 +0000",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/10/pour-one-out-for-tensorflow-as-google-stops-working-on-its-groundbreaking-ml-library/5315937",
+      "matched_keywords": [
+        "Google"
+      ]
+    },
+    {
+      "title": "Frontier AI agents keep mum about past indiscretions",
+      "source": "The Register",
+      "published": "Thu, 10 Dec 2026 16:35:34 +0000",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/10/frontier-ai-agents-keep-mum-about-past-indiscretions/5315839",
+      "matched_keywords": [
+        "AI",
+        "benchmark"
       ]
     },
     {
@@ -199,62 +248,6 @@
       "link": "https://www.theregister.com/ai-and-ml/2026/12/08/anthropic-forbids-claude-from-being-used-to-conjure-hostile-math/5315434",
       "matched_keywords": [
         "Anthropic"
-      ]
-    },
-    {
-      "title": "DoJ adds Megaspeed associate to Supermicro chip smuggling case",
-      "source": "The Register",
-      "published": "Tue, 08 Dec 2026 20:11:00 +0000",
-      "link": "https://www.theregister.com/legal/2026/12/08/doj-adds-megaspeed-associate-to-supermicro-chip-smuggling-case/5315388",
-      "matched_keywords": [
-        "GPU",
-        "Nvidia"
-      ]
-    },
-    {
-      "title": "SQLite 3.55.0 ends the database's entirely human-written run",
-      "source": "The Register",
-      "published": "Tue, 08 Dec 2026 18:15:00 +0000",
-      "link": "https://www.theregister.com/databases/2026/12/08/sqlite-3550-ends-the-databases-entirely-human-written-run/5315367",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Fortra pulls Cobalt Strike licenses after suspected AI-powered intrusion",
-      "source": "The Register",
-      "published": "Tue, 08 Dec 2026 16:46:00 +0000",
-      "link": "https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "AI companies are trying to avoid scrutiny by banning benchmark tests",
-      "source": "The Register",
-      "published": "Tue, 08 Dec 2026 16:00:00 +0000",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/08/ai-companies-are-trying-to-avoid-scrutiny-by-banning-benchmark-tests/5315175",
-      "matched_keywords": [
-        "AI",
-        "benchmark"
-      ]
-    },
-    {
-      "title": "Alpine Linux gives the all clear for AI-assisted code",
-      "source": "The Register",
-      "published": "Tue, 08 Dec 2026 12:29:00 +0000",
-      "link": "https://www.theregister.com/os-platforms/2026/12/08/alpine-linux-gives-the-all-clear-for-ai-assisted-code/5315100",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "AstroNav Puts RP2350 in the Nose of a Rocket",
-      "source": "Hackaday",
-      "published": "Thu, 10 Dec 2026 09:00:19 +0000",
-      "link": "https://hackaday.com/2026/12/10/astronav-puts-rp2350-in-the-nose-of-a-rocket/",
-      "matched_keywords": [
-        "model"
       ]
     }
   ]
