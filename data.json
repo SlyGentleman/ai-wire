@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T12:05:01.184427+00:00",
+  "last_updated": "2026-12-14T12:05:01.673832+00:00",
   "entries": [
     {
       "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
@@ -69,6 +69,33 @@
       "source": "Ars Technica",
       "published": "Fri, 06 Nov 2026 20:56:41 +0000",
       "link": "https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Custom AI chips could teach Broadcom's customers to cut it out",
+      "source": "The Register",
+      "published": "Mon, 14 Dec 2026 09:31:00 +0000",
+      "link": "https://www.theregister.com/columnists/2026/12/14/custom-ai-chips-could-teach-broadcoms-customers-to-cut-it-out/5316068",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "AI tripled our hardware bills in a year, wails Wikimedia Foundation",
+      "source": "The Register",
+      "published": "Mon, 14 Dec 2026 06:12:56 +0000",
+      "link": "https://www.theregister.com/on-prem/2026/12/14/ai-tripled-our-hardware-bills-in-a-year-wails-wikimedia-foundation/5316307",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Australian supermarket Woolworths using \u2018manual procedures\u2019 to get food into stores after cyberattacks",
+      "source": "The Register",
+      "published": "Mon, 14 Dec 2026 01:08:39 +0000",
+      "link": "https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291",
       "matched_keywords": [
         "AI"
       ]
@@ -223,43 +250,6 @@
       "link": "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704",
       "matched_keywords": [
         "AI"
-      ]
-    },
-    {
-      "title": "Most workers say babysitting AI agents is more hassle than just doing the job",
-      "source": "The Register",
-      "published": "Wed, 09 Dec 2026 17:18:49 +0000",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/09/most-workers-say-babysitting-ai-agents-is-more-hassle-than-just-doing-the-job/5315621",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "AI appetite pushes colocation revenue past $20B a quarter",
-      "source": "The Register",
-      "published": "Wed, 09 Dec 2026 16:45:00 +0000",
-      "link": "https://www.theregister.com/off-prem/2026/12/09/ai-appetite-pushes-colocation-revenue-past-20b-a-quarter/5315615",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Scale Across the New Era of AI Networking",
-      "source": "The Register",
-      "published": "Wed, 09 Dec 2026 16:00:00 +0000",
-      "link": "https://www.theregister.com/networks/2026/12/09/sponsored-scale-across-the-new-era-of-ai-networking/5314742",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Flipper Zero as a GPU Status Display",
-      "source": "Hackaday",
-      "published": "Sun, 13 Dec 2026 03:00:34 +0000",
-      "link": "https://hackaday.com/2026/12/12/flipper-zero-as-a-gpu-status-display/",
-      "matched_keywords": [
-        "GPU",
-        "gpu"
       ]
     }
   ]
