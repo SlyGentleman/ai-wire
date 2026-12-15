@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T12:05:01.673832+00:00",
+  "last_updated": "2026-12-15T12:05:01.741762+00:00",
   "entries": [
     {
       "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
@@ -65,10 +65,52 @@
       ]
     },
     {
-      "title": "Chainalysis says hackers stole credentials and tokens for all of its customers",
-      "source": "Ars Technica",
-      "published": "Fri, 06 Nov 2026 20:56:41 +0000",
-      "link": "https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/",
+      "title": "Pack a parachute: OpenAI Skydive aims to get you jumping into agentic PC ops",
+      "source": "The Register",
+      "published": "Tue, 15 Dec 2026 00:02:29 +0000",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/15/pack-a-parachute-openai-skydive-aims-to-get-you-jumping-into-agentic-pc-ops/5316574",
+      "matched_keywords": [
+        "AI",
+        "OpenAI",
+        "model"
+      ]
+    },
+    {
+      "title": "Meta is ripping books apart to scan them in a desperate bid to catch up with AI competitors",
+      "source": "The Register",
+      "published": "Mon, 14 Dec 2026 22:02:00 +0000",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523",
+      "matched_keywords": [
+        "AI",
+        "Anthropic"
+      ]
+    },
+    {
+      "title": "Hostile AI agents are like teenage boys \u2013 easily distracted by a video game",
+      "source": "The Register",
+      "published": "Mon, 14 Dec 2026 20:36:27 +0000",
+      "link": "https://www.theregister.com/research/2026/12/14/hostile-ai-agents-are-like-teenage-boys-easily-distracted-by-a-video-game/5316535",
+      "matched_keywords": [
+        "AI",
+        "model"
+      ]
+    },
+    {
+      "title": "DeepSeek hasn't kicked its Nvidia habit yet, but it's spreading the wealth to Huawei NPUs",
+      "source": "The Register",
+      "published": "Mon, 14 Dec 2026 19:15:00 +0000",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/14/deepseek-hasnt-kicked-its-nvidia-habit-yet-but-its-spreading-the-wealth-to-huawei-npus/5316510",
+      "matched_keywords": [
+        "DeepSeek",
+        "Nvidia",
+        "model"
+      ]
+    },
+    {
+      "title": "There\u2019s a swarm of agents at work in your enterprise \u2014 who they are and what are they doing?",
+      "source": "The Register",
+      "published": "Mon, 14 Dec 2026 16:00:00 +0000",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/14/sponsored-theres-a-swarm-of-agents-at-work-in-your-enterprise-who-they-are-and-what-are-they-doing/5315796",
       "matched_keywords": [
         "AI"
       ]
@@ -156,98 +198,6 @@
       "source": "The Register",
       "published": "Fri, 11 Dec 2026 05:57:00 +0000",
       "link": "https://www.theregister.com/networks/2026/12/11/newly-approved-p8023dj-standard-spins-ethernet-to-16-terabits-per-second/5316002",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Nvidia won\u2019t sell GPUs to \u2018regional cloud providers\u2019 - will ship entire systems it owns instead",
-      "source": "The Register",
-      "published": "Fri, 11 Dec 2026 03:57:07 +0000",
-      "link": "https://www.theregister.com/systems/2026/12/11/nvidia-wont-sell-gpus-to-regional-cloud-providers-will-ship-entire-systems-it-owns-instead/5315995",
-      "matched_keywords": [
-        "Nvidia"
-      ]
-    },
-    {
-      "title": "Pour one out for TensorFlow as Google stops working on its groundbreaking ML library",
-      "source": "The Register",
-      "published": "Thu, 10 Dec 2026 23:26:11 +0000",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/10/pour-one-out-for-tensorflow-as-google-stops-working-on-its-groundbreaking-ml-library/5315937",
-      "matched_keywords": [
-        "Google"
-      ]
-    },
-    {
-      "title": "Frontier AI agents keep mum about past indiscretions",
-      "source": "The Register",
-      "published": "Thu, 10 Dec 2026 16:35:34 +0000",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/10/frontier-ai-agents-keep-mum-about-past-indiscretions/5315839",
-      "matched_keywords": [
-        "AI",
-        "benchmark"
-      ]
-    },
-    {
-      "title": "Developer gives vintage Sun workstation a reason to boot again",
-      "source": "The Register",
-      "published": "Thu, 10 Dec 2026 11:28:00 +0000",
-      "link": "https://www.theregister.com/os-platforms/2026/12/10/developer-gives-vintage-sun-workstation-a-reason-to-boot-again/5315597",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "MPs press datacenter lobby on water, sovereignty, and local community say",
-      "source": "The Register",
-      "published": "Thu, 10 Dec 2026 10:34:00 +0000",
-      "link": "https://www.theregister.com/off-prem/2026/12/10/mps-press-datacenter-lobby-on-water-sovereignty-and-local-community-say/5315553",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Open weight models have caught up with Anthropic Mythos, which was supposed to be the end of cybersecurity",
-      "source": "The Register",
-      "published": "Thu, 10 Dec 2026 08:27:00 +0000",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/10/open-weight-models-have-caught-up-with-anthropic-mythos-which-was-supposed-to-be-the-end-of-cybersecurity/5315745",
-      "matched_keywords": [
-        "Anthropic"
-      ]
-    },
-    {
-      "title": "Broadcom thinks AI labs can\u2019t afford to run GPUs, because custom chips are more efficient",
-      "source": "The Register",
-      "published": "Thu, 10 Dec 2026 07:29:00 +0000",
-      "link": "https://www.theregister.com/systems/2026/12/10/broadcom-thinks-ai-labs-cant-afford-to-run-gpus-because-custom-chips-are-more-efficient/5315779",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Jensen Huang kissed $189 million goodbye when he quit as CEO, embraced $1 salary to return",
-      "source": "The Register",
-      "published": "Thu, 10 Dec 2026 05:27:52 +0000",
-      "link": "https://www.theregister.com/legal/2026/12/10/jensen-huang-kissed-189-million-goodbye-when-he-quit-as-ceo-embraced-1-salary-to-return/5315772",
-      "matched_keywords": [
-        "Nvidia"
-      ]
-    },
-    {
-      "title": "Nvidia blames ransomware gang's leak on third-party supplier",
-      "source": "The Register",
-      "published": "Thu, 10 Dec 2026 00:08:44 +0000",
-      "link": "https://www.theregister.com/security/2026/12/10/nvidia-blames-ransomware-gangs-leak-on-third-party-supplier/5315739",
-      "matched_keywords": [
-        "AI",
-        "Nvidia"
-      ]
-    },
-    {
-      "title": "Critical Microsoft NemesIIS bug under widespread attack just hours after disclosure",
-      "source": "The Register",
-      "published": "Wed, 09 Dec 2026 20:52:52 +0000",
-      "link": "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704",
       "matched_keywords": [
         "AI"
       ]
