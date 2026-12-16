@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15T12:05:01.741762+00:00",
+  "last_updated": "2026-12-16T12:05:01.461175+00:00",
   "entries": [
     {
       "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
@@ -60,6 +60,78 @@
       "source": "Ars Technica",
       "published": "Mon, 16 Nov 2026 20:37:47 +0000",
       "link": "https://arstechnica.com/tech-policy/2026/11/shareholders-sue-intel-its-ceo-and-cfo-after-stock-drops-28-6-percent-in-one-day/",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Airbus's all-hands bug alarms go off 65 times as AI flaw finding goes into overdrive",
+      "source": "The Register",
+      "published": "Wed, 16 Dec 2026 09:35:00 +0000",
+      "link": "https://www.theregister.com/cyber-crime/2026/12/16/airbuss-all-hands-bug-alarms-go-off-65-times-as-ai-flaw-finding-goes-into-overdrive/5316379",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "OpenAI floats a technique that makes exploits become more effective as they run",
+      "source": "The Register",
+      "published": "Wed, 16 Dec 2026 00:27:41 +0000",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880",
+      "matched_keywords": [
+        "OpenAI"
+      ]
+    },
+    {
+      "title": "I spy with my little AI",
+      "source": "The Register",
+      "published": "Tue, 15 Dec 2026 21:08:31 +0000",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/15/i-spy-with-my-little-ai/5316838",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Oracle AI cloud backlog takes a hit from US chip restrictions",
+      "source": "The Register",
+      "published": "Tue, 15 Dec 2026 18:38:00 +0000",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/15/oracle-ai-cloud-backlog-takes-a-hit-from-us-chip-restrictions/5316690",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "AI agents: be prepared to fail",
+      "source": "The Register",
+      "published": "Tue, 15 Dec 2026 16:00:00 +0000",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/15/sponsored-ai-agents-be-prepared-to-fail/5315802",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Backblaze says AI hard disk shortage limits its choice of drives",
+      "source": "The Register",
+      "published": "Tue, 15 Dec 2026 14:07:00 +0000",
+      "link": "https://www.theregister.com/storage/2026/12/15/backblaze-says-ai-hard-disk-shortage-limits-its-choice-of-drives/5316684",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Brit competition cops order Meta to let rival AI agents back into WhatsApp",
+      "source": "The Register",
+      "published": "Tue, 15 Dec 2026 13:29:00 +0000",
+      "link": "https://www.theregister.com/applications/2026/12/15/brit-competition-cops-order-meta-to-let-rival-ai-agents-back-into-whatsapp/5316672",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "UK PM warns dangerous AI incident could be weeks away, still wants tech in every public service",
+      "source": "The Register",
+      "published": "Tue, 15 Dec 2026 12:45:00 +0000",
+      "link": "https://www.theregister.com/public-sector/2026/12/15/uk-pm-warns-dangerous-ai-incident-could-be-weeks-away-still-wants-tech-in-every-public-service/5316631",
       "matched_keywords": [
         "AI"
       ]
@@ -129,75 +201,6 @@
       "source": "The Register",
       "published": "Mon, 14 Dec 2026 06:12:56 +0000",
       "link": "https://www.theregister.com/on-prem/2026/12/14/ai-tripled-our-hardware-bills-in-a-year-wails-wikimedia-foundation/5316307",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Australian supermarket Woolworths using \u2018manual procedures\u2019 to get food into stores after cyberattacks",
-      "source": "The Register",
-      "published": "Mon, 14 Dec 2026 01:08:39 +0000",
-      "link": "https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Meta, Nvidia team up to juice PyTorch training performance for Muse",
-      "source": "The Register",
-      "published": "Fri, 11 Dec 2026 21:56:04 +0000",
-      "link": "https://www.theregister.com/systems/2026/12/11/meta-nvidia-team-up-to-juice-pytorch-training-performance-for-muse/5316245",
-      "matched_keywords": [
-        "Nvidia"
-      ]
-    },
-    {
-      "title": "Crypto-wizards beg OpenAI and Anthropic for access to latest super-models",
-      "source": "The Register",
-      "published": "Fri, 11 Dec 2026 21:14:28 +0000",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228",
-      "matched_keywords": [
-        "AI",
-        "Anthropic",
-        "OpenAI"
-      ]
-    },
-    {
-      "title": "Twenty times faster in just six months: Inside an AI-native agentic software development lifecycle",
-      "source": "The Register",
-      "published": "Fri, 11 Dec 2026 16:00:00 +0000",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/11/sponsored-twenty-times-faster-in-just-six-months-inside-an-ai-native-agentic-software-development-lifecycle/5316033",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Server industry revenue nearly doubles as AI sucks the life out of everything else",
-      "source": "The Register",
-      "published": "Fri, 11 Dec 2026 13:26:00 +0000",
-      "link": "https://www.theregister.com/systems/2026/12/11/server-industry-revenue-nearly-doubles-as-ai-sucks-the-life-out-of-everything-else/5316095",
-      "matched_keywords": [
-        "AI",
-        "GPU"
-      ]
-    },
-    {
-      "title": "AI models often skew searches by guessing, then finding online sources that match their guesses",
-      "source": "The Register",
-      "published": "Fri, 11 Dec 2026 11:02:00 +0000",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/11/ai-models-often-skew-searches-by-guessing-then-finding-online-sources-that-match-their-guesses/5315941",
-      "matched_keywords": [
-        "AI",
-        "Anthropic",
-        "Google",
-        "OpenAI"
-      ]
-    },
-    {
-      "title": "Newly approved P802.3dj standard spins Ethernet to 1.6 terabits per second",
-      "source": "The Register",
-      "published": "Fri, 11 Dec 2026 05:57:00 +0000",
-      "link": "https://www.theregister.com/networks/2026/12/11/newly-approved-p8023dj-standard-spins-ethernet-to-16-terabits-per-second/5316002",
       "matched_keywords": [
         "AI"
       ]
