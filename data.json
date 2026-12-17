@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T12:05:01.461175+00:00",
+  "last_updated": "2026-12-17T12:05:01.908834+00:00",
   "entries": [
     {
       "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
@@ -62,6 +62,55 @@
       "link": "https://arstechnica.com/tech-policy/2026/11/shareholders-sue-intel-its-ceo-and-cfo-after-stock-drops-28-6-percent-in-one-day/",
       "matched_keywords": [
         "AI"
+      ]
+    },
+    {
+      "title": "AI's leading labs are acting unsafely, 4 state AGs say in group lawsuit",
+      "source": "The Register",
+      "published": "Wed, 16 Dec 2026 22:06:52 +0000",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165",
+      "matched_keywords": [
+        "AI",
+        "Anthropic",
+        "OpenAI"
+      ]
+    },
+    {
+      "title": "Undertext promises to record whether work came from humans or bots",
+      "source": "The Register",
+      "published": "Wed, 16 Dec 2026 21:03:34 +0000",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/16/undertext-promises-to-record-whether-work-came-from-humans-or-bots/5317146",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Nvidia cargo theft bust by Cali cops, $200M-plus in stolen chips recovered",
+      "source": "The Register",
+      "published": "Wed, 16 Dec 2026 18:08:14 +0000",
+      "link": "https://www.theregister.com/offbeat/2026/12/16/nvidia-cargo-theft-bust-by-cali-cops-200m-plus-in-stolen-chips-recovered/5317105",
+      "matched_keywords": [
+        "AI",
+        "Nvidia"
+      ]
+    },
+    {
+      "title": "Democrats want AI datacenters to pay for their power habit",
+      "source": "The Register",
+      "published": "Wed, 16 Dec 2026 16:45:00 +0000",
+      "link": "https://www.theregister.com/on-prem/2026/12/16/democrats-want-ai-datacenters-to-pay-for-their-power-habit/5317077",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Gimlet Labs serves up Nvidia GPUs on Cerebras' dinner-plate-sized chips for super-fast inference",
+      "source": "The Register",
+      "published": "Wed, 16 Dec 2026 16:00:00 +0000",
+      "link": "https://www.theregister.com/systems/2026/12/16/gimlet-labs-serves-up-nvidia-gpus-on-cerebras-dinner-plate-sized-chips-for-super-fast-inference/5316845",
+      "matched_keywords": [
+        "Nvidia",
+        "model"
       ]
     },
     {
@@ -179,30 +228,13 @@
       ]
     },
     {
-      "title": "There\u2019s a swarm of agents at work in your enterprise \u2014 who they are and what are they doing?",
-      "source": "The Register",
-      "published": "Mon, 14 Dec 2026 16:00:00 +0000",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/14/sponsored-theres-a-swarm-of-agents-at-work-in-your-enterprise-who-they-are-and-what-are-they-doing/5315796",
+      "title": "A Bluetooth Bridge For Google Stadia Controllers",
+      "source": "Hackaday",
+      "published": "Thu, 17 Dec 2026 09:00:19 +0000",
+      "link": "https://hackaday.com/2026/12/17/a-bluetooth-bridge-for-google-stadia-controllers/",
       "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Custom AI chips could teach Broadcom's customers to cut it out",
-      "source": "The Register",
-      "published": "Mon, 14 Dec 2026 09:31:00 +0000",
-      "link": "https://www.theregister.com/columnists/2026/12/14/custom-ai-chips-could-teach-broadcoms-customers-to-cut-it-out/5316068",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "AI tripled our hardware bills in a year, wails Wikimedia Foundation",
-      "source": "The Register",
-      "published": "Mon, 14 Dec 2026 06:12:56 +0000",
-      "link": "https://www.theregister.com/on-prem/2026/12/14/ai-tripled-our-hardware-bills-in-a-year-wails-wikimedia-foundation/5316307",
-      "matched_keywords": [
-        "AI"
+        "Google",
+        "google"
       ]
     }
   ]
