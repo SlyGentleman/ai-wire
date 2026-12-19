@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T12:05:01.908834+00:00",
+  "last_updated": "2026-12-19T12:05:01.796353+00:00",
   "entries": [
     {
       "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
@@ -65,10 +65,114 @@
       ]
     },
     {
+      "title": "If Google can turn off AI Overviews for school kids, what about the rest of us?",
+      "source": "The Register",
+      "published": "Fri, 18 Dec 2026 16:55:00 +0000",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/18/if-google-can-turn-off-ai-overviews-for-school-kids-what-about-the-rest-of-us/5317788",
+      "matched_keywords": [
+        "AI",
+        "Google"
+      ]
+    },
+    {
+      "title": "Anthropic offers scientists $100 million to find out whether its AI is talking nonsense",
+      "source": "The Register",
+      "published": "Fri, 18 Dec 2026 16:23:46 +0000",
+      "link": "https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779",
+      "matched_keywords": [
+        "AI",
+        "Anthropic"
+      ]
+    },
+    {
+      "title": "How AI Enables Proactive Prevention: Introducing 'Frontier Virtual Patching'",
+      "source": "The Register",
+      "published": "Fri, 18 Dec 2026 01:00:00 +0000",
+      "link": "https://www.theregister.com/security/2026/12/18/sponsored-how-ai-enables-proactive-prevention-introducing-frontier-virtual-patching/5317061",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "From AI compute to AI factory: what it takes to put ASUS AI POD with NVIDIA Vera Rubin NVL72 into production",
+      "source": "The Register",
+      "published": "Fri, 18 Dec 2026 01:00:00 +0000",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/18/sponsored-from-ai-compute-to-ai-factory-what-it-takes-to-put-asus-ai-pod-with-nvidia-vera-rubin-nvl72-into-production/5316457",
+      "matched_keywords": [
+        "AI",
+        "NVIDIA",
+        "compute"
+      ]
+    },
+    {
+      "title": "Secure hybrid clouds and AI workloads with next-gen software firewalls",
+      "source": "The Register",
+      "published": "Fri, 18 Dec 2026 00:01:00 +0000",
+      "link": "https://www.theregister.com/security/2026/12/18/sponsored-secure-hybrid-clouds-and-ai-workloads-with-next-gen-software-firewalls/5317072",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Inception joins the ARTEX hacking party",
+      "source": "The Register",
+      "published": "Thu, 17 Dec 2026 22:28:50 +0000",
+      "link": "https://www.theregister.com/cyber-crime/2026/12/17/inception-joins-the-artex-hacking-party/5317534",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "OpenAI's GPT-6.3 Astra guesses iPhone PINs from videos of thumb movements",
+      "source": "The Register",
+      "published": "Thu, 17 Dec 2026 21:06:00 +0000",
+      "link": "https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387",
+      "matched_keywords": [
+        "OpenAI"
+      ]
+    },
+    {
+      "title": "China can have our AI chip hand-me-downs when we've outgrown them, says Uncle Sam's bean counter",
+      "source": "The Register",
+      "published": "Thu, 17 Dec 2026 19:49:13 +0000",
+      "link": "https://www.theregister.com/public-sector/2026/12/17/china-can-have-our-ai-chip-hand-me-downs-when-weve-outgrown-them-says-uncle-sams-bean-counter/5317454",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "From data to intelligence: How HPE AI Factory with NVIDIA turns AI ambition into business advantage",
+      "source": "The Register",
+      "published": "Thu, 17 Dec 2026 16:00:00 +0000",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/17/sponsored-from-data-to-intelligence-how-hpe-ai-factory-with-nvidia-turns-ai-ambition-into-business-advantage/5316786",
+      "matched_keywords": [
+        "AI",
+        "NVIDIA"
+      ]
+    },
+    {
+      "title": "US Justice Department caught up in AI-powered NemesIIS hacking spree",
+      "source": "The Register",
+      "published": "Thu, 17 Dec 2026 15:34:00 +0000",
+      "link": "https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Google coughs up $1B payout after switching Gemini on for kids",
+      "source": "The Register",
+      "published": "Thu, 17 Dec 2026 13:14:00 +0000",
+      "link": "https://www.theregister.com/legal/2026/12/17/google-coughs-up-1b-payout-after-switching-gemini-on-for-kids/5317278",
+      "matched_keywords": [
+        "Google"
+      ]
+    },
+    {
       "title": "AI's leading labs are acting unsafely, 4 state AGs say in group lawsuit",
       "source": "The Register",
       "published": "Wed, 16 Dec 2026 22:06:52 +0000",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165",
+      "link": "https://www.theregister.com/legal/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165",
       "matched_keywords": [
         "AI",
         "Anthropic",
@@ -114,127 +218,12 @@
       ]
     },
     {
-      "title": "Airbus's all-hands bug alarms go off 65 times as AI flaw finding goes into overdrive",
-      "source": "The Register",
-      "published": "Wed, 16 Dec 2026 09:35:00 +0000",
-      "link": "https://www.theregister.com/cyber-crime/2026/12/16/airbuss-all-hands-bug-alarms-go-off-65-times-as-ai-flaw-finding-goes-into-overdrive/5316379",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "OpenAI floats a technique that makes exploits become more effective as they run",
-      "source": "The Register",
-      "published": "Wed, 16 Dec 2026 00:27:41 +0000",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880",
-      "matched_keywords": [
-        "OpenAI"
-      ]
-    },
-    {
-      "title": "I spy with my little AI",
-      "source": "The Register",
-      "published": "Tue, 15 Dec 2026 21:08:31 +0000",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/15/i-spy-with-my-little-ai/5316838",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Oracle AI cloud backlog takes a hit from US chip restrictions",
-      "source": "The Register",
-      "published": "Tue, 15 Dec 2026 18:38:00 +0000",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/15/oracle-ai-cloud-backlog-takes-a-hit-from-us-chip-restrictions/5316690",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "AI agents: be prepared to fail",
-      "source": "The Register",
-      "published": "Tue, 15 Dec 2026 16:00:00 +0000",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/15/sponsored-ai-agents-be-prepared-to-fail/5315802",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Backblaze says AI hard disk shortage limits its choice of drives",
-      "source": "The Register",
-      "published": "Tue, 15 Dec 2026 14:07:00 +0000",
-      "link": "https://www.theregister.com/storage/2026/12/15/backblaze-says-ai-hard-disk-shortage-limits-its-choice-of-drives/5316684",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Brit competition cops order Meta to let rival AI agents back into WhatsApp",
-      "source": "The Register",
-      "published": "Tue, 15 Dec 2026 13:29:00 +0000",
-      "link": "https://www.theregister.com/applications/2026/12/15/brit-competition-cops-order-meta-to-let-rival-ai-agents-back-into-whatsapp/5316672",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "UK PM warns dangerous AI incident could be weeks away, still wants tech in every public service",
-      "source": "The Register",
-      "published": "Tue, 15 Dec 2026 12:45:00 +0000",
-      "link": "https://www.theregister.com/public-sector/2026/12/15/uk-pm-warns-dangerous-ai-incident-could-be-weeks-away-still-wants-tech-in-every-public-service/5316631",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Pack a parachute: OpenAI Skydive aims to get you jumping into agentic PC ops",
-      "source": "The Register",
-      "published": "Tue, 15 Dec 2026 00:02:29 +0000",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/15/pack-a-parachute-openai-skydive-aims-to-get-you-jumping-into-agentic-pc-ops/5316574",
-      "matched_keywords": [
-        "AI",
-        "OpenAI",
-        "model"
-      ]
-    },
-    {
-      "title": "Meta is ripping books apart to scan them in a desperate bid to catch up with AI competitors",
-      "source": "The Register",
-      "published": "Mon, 14 Dec 2026 22:02:00 +0000",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523",
-      "matched_keywords": [
-        "AI",
-        "Anthropic"
-      ]
-    },
-    {
-      "title": "Hostile AI agents are like teenage boys \u2013 easily distracted by a video game",
-      "source": "The Register",
-      "published": "Mon, 14 Dec 2026 20:36:27 +0000",
-      "link": "https://www.theregister.com/research/2026/12/14/hostile-ai-agents-are-like-teenage-boys-easily-distracted-by-a-video-game/5316535",
-      "matched_keywords": [
-        "AI",
-        "model"
-      ]
-    },
-    {
-      "title": "DeepSeek hasn't kicked its Nvidia habit yet, but it's spreading the wealth to Huawei NPUs",
-      "source": "The Register",
-      "published": "Mon, 14 Dec 2026 19:15:00 +0000",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/14/deepseek-hasnt-kicked-its-nvidia-habit-yet-but-its-spreading-the-wealth-to-huawei-npus/5316510",
-      "matched_keywords": [
-        "DeepSeek",
-        "Nvidia",
-        "model"
-      ]
-    },
-    {
-      "title": "A Bluetooth Bridge For Google Stadia Controllers",
+      "title": "Trilithon Magi Cluster Is The Adoration of the Raspberry",
       "source": "Hackaday",
-      "published": "Thu, 17 Dec 2026 09:00:19 +0000",
-      "link": "https://hackaday.com/2026/12/17/a-bluetooth-bridge-for-google-stadia-controllers/",
+      "published": "Sat, 19 Dec 2026 06:00:51 +0000",
+      "link": "https://hackaday.com/2026/12/18/trilithon-magi-cluster-is-the-adoration-of-the-raspberry/",
       "matched_keywords": [
-        "Google",
-        "google"
+        "compute"
       ]
     }
   ]
