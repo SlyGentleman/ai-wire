@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T12:05:01.796353+00:00",
+  "last_updated": "2026-12-20T12:05:01.169191+00:00",
   "entries": [
     {
       "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
@@ -215,15 +215,6 @@
       "matched_keywords": [
         "Nvidia",
         "model"
-      ]
-    },
-    {
-      "title": "Trilithon Magi Cluster Is The Adoration of the Raspberry",
-      "source": "Hackaday",
-      "published": "Sat, 19 Dec 2026 06:00:51 +0000",
-      "link": "https://hackaday.com/2026/12/18/trilithon-magi-cluster-is-the-adoration-of-the-raspberry/",
-      "matched_keywords": [
-        "compute"
       ]
     }
   ]
