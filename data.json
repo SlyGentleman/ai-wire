@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T12:05:01.169191+00:00",
+  "last_updated": "2026-12-21T12:05:01.211786+00:00",
   "entries": [
     {
       "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
@@ -60,6 +60,15 @@
       "source": "Ars Technica",
       "published": "Mon, 16 Nov 2026 20:37:47 +0000",
       "link": "https://arstechnica.com/tech-policy/2026/11/shareholders-sue-intel-its-ceo-and-cfo-after-stock-drops-28-6-percent-in-one-day/",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Hey, AI labs. We have something you need and this time you can't steal it",
+      "source": "The Register",
+      "published": "Mon, 21 Dec 2026 09:30:00 +0000",
+      "link": "https://www.theregister.com/columnists/2026/12/21/hey-ai-labs-we-have-something-you-need-and-this-time-you-cant-steal-it/5317615",
       "matched_keywords": [
         "AI"
       ]
@@ -177,44 +186,6 @@
         "AI",
         "Anthropic",
         "OpenAI"
-      ]
-    },
-    {
-      "title": "Undertext promises to record whether work came from humans or bots",
-      "source": "The Register",
-      "published": "Wed, 16 Dec 2026 21:03:34 +0000",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/16/undertext-promises-to-record-whether-work-came-from-humans-or-bots/5317146",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Nvidia cargo theft bust by Cali cops, $200M-plus in stolen chips recovered",
-      "source": "The Register",
-      "published": "Wed, 16 Dec 2026 18:08:14 +0000",
-      "link": "https://www.theregister.com/offbeat/2026/12/16/nvidia-cargo-theft-bust-by-cali-cops-200m-plus-in-stolen-chips-recovered/5317105",
-      "matched_keywords": [
-        "AI",
-        "Nvidia"
-      ]
-    },
-    {
-      "title": "Democrats want AI datacenters to pay for their power habit",
-      "source": "The Register",
-      "published": "Wed, 16 Dec 2026 16:45:00 +0000",
-      "link": "https://www.theregister.com/on-prem/2026/12/16/democrats-want-ai-datacenters-to-pay-for-their-power-habit/5317077",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Gimlet Labs serves up Nvidia GPUs on Cerebras' dinner-plate-sized chips for super-fast inference",
-      "source": "The Register",
-      "published": "Wed, 16 Dec 2026 16:00:00 +0000",
-      "link": "https://www.theregister.com/systems/2026/12/16/gimlet-labs-serves-up-nvidia-gpus-on-cerebras-dinner-plate-sized-chips-for-super-fast-inference/5316845",
-      "matched_keywords": [
-        "Nvidia",
-        "model"
       ]
     }
   ]
