@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T12:05:01.707122+00:00",
+  "last_updated": "2026-12-25T12:05:01.265536+00:00",
   "entries": [
     {
       "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
@@ -60,6 +60,24 @@
       "source": "Ars Technica",
       "published": "Mon, 16 Nov 2026 20:37:47 +0000",
       "link": "https://arstechnica.com/tech-policy/2026/11/shareholders-sue-intel-its-ceo-and-cfo-after-stock-drops-28-6-percent-in-one-day/",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
+      "source": "The Register",
+      "published": "Thu, 24 Dec 2026 19:24:22 +0000",
+      "link": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "South Korean memory giant SK Hynix earmarks $10B for AI expansion",
+      "source": "The Register",
+      "published": "Thu, 24 Dec 2026 18:28:16 +0000",
+      "link": "https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424",
       "matched_keywords": [
         "AI"
       ]
@@ -219,35 +237,6 @@
       "link": "https://www.theregister.com/columnists/2026/12/21/hey-ai-labs-we-have-something-you-need-and-this-time-you-cant-steal-it/5317615",
       "matched_keywords": [
         "AI"
-      ]
-    },
-    {
-      "title": "If Google can turn off AI Overviews for school kids, what about the rest of us?",
-      "source": "The Register",
-      "published": "Fri, 18 Dec 2026 16:55:00 +0000",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/18/if-google-can-turn-off-ai-overviews-for-school-kids-what-about-the-rest-of-us/5317788",
-      "matched_keywords": [
-        "AI",
-        "Google"
-      ]
-    },
-    {
-      "title": "Anthropic offers scientists $100 million to find out whether its AI is talking nonsense",
-      "source": "The Register",
-      "published": "Fri, 18 Dec 2026 16:23:46 +0000",
-      "link": "https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779",
-      "matched_keywords": [
-        "AI",
-        "Anthropic"
-      ]
-    },
-    {
-      "title": "Overengineering a Router to Show off to Friends",
-      "source": "Hackaday",
-      "published": "Thu, 24 Dec 2026 00:00:07 +0000",
-      "link": "https://hackaday.com/2026/12/23/overengineering-a-router-to-show-off-to-friends/",
-      "matched_keywords": [
-        "Google"
       ]
     }
   ]
