@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T12:05:01.455687+00:00",
+  "last_updated": "2026-12-27T12:05:01.664722+00:00",
   "entries": [
     {
       "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
@@ -60,6 +60,15 @@
       "source": "Ars Technica",
       "published": "Mon, 16 Nov 2026 20:37:47 +0000",
       "link": "https://arstechnica.com/tech-policy/2026/11/shareholders-sue-intel-its-ceo-and-cfo-after-stock-drops-28-6-percent-in-one-day/",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Supercomputing gets trendy as the AI kids confront the same problems HPC boffins have been solving for decades",
+      "source": "The Register",
+      "published": "Sun, 27 Dec 2026 11:41:00 +0000",
+      "link": "https://www.theregister.com/hpc/2026/12/27/supercomputing-gets-trendy-as-the-ai-kids-confront-the-same-problems-hpc-boffins-have-been-solving-for-decades/5313276",
       "matched_keywords": [
         "AI"
       ]
