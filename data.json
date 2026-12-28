@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T12:05:01.664722+00:00",
+  "last_updated": "2026-12-28T12:05:01.568860+00:00",
   "entries": [
     {
       "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
@@ -60,6 +60,15 @@
       "source": "Ars Technica",
       "published": "Mon, 16 Nov 2026 20:37:47 +0000",
       "link": "https://arstechnica.com/tech-policy/2026/11/shareholders-sue-intel-its-ceo-and-cfo-after-stock-drops-28-6-percent-in-one-day/",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "What evil lurks in the hearts of LLMs? AI forensics is on the case",
+      "source": "The Register",
+      "published": "Mon, 28 Dec 2026 08:24:00 +0000",
+      "link": "https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953",
       "matched_keywords": [
         "AI"
       ]
