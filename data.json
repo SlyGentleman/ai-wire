@@ -1,6 +1,15 @@
 {
-  "last_updated": "2026-12-28T12:05:01.568860+00:00",
+  "last_updated": "2026-12-30T12:05:01.627841+00:00",
   "entries": [
+    {
+      "title": "2026 was the year that AI changed security forever",
+      "source": "Ars Technica",
+      "published": "Mon, 28 Dec 2026 13:00:38 +0000",
+      "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
     {
       "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
       "source": "Ars Technica",
@@ -60,6 +69,62 @@
       "source": "Ars Technica",
       "published": "Mon, 16 Nov 2026 20:37:47 +0000",
       "link": "https://arstechnica.com/tech-policy/2026/11/shareholders-sue-intel-its-ceo-and-cfo-after-stock-drops-28-6-percent-in-one-day/",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "MariaDB welcomes AI-assisted contributions, but wants humans accountable",
+      "source": "The Register",
+      "published": "Wed, 30 Dec 2026 11:59:00 +0000",
+      "link": "https://www.theregister.com/databases/2026/12/30/mariadb-welcomes-ai-assisted-contributions-but-wants-humans-accountable/5317036",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Google cries thief as attacker steals code from two AI models",
+      "source": "The Register",
+      "published": "Tue, 29 Dec 2026 23:24:30 +0000",
+      "link": "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581",
+      "matched_keywords": [
+        "AI",
+        "Google"
+      ]
+    },
+    {
+      "title": "AI-free Haiku OS seeing lots of AI-related activity",
+      "source": "The Register",
+      "published": "Tue, 29 Dec 2026 19:58:57 +0000",
+      "link": "https://www.theregister.com/os-platforms/2026/12/29/ai-free-haiku-os-seeing-lots-of-ai-related-activity/5318553",
+      "matched_keywords": [
+        "AI",
+        "LLM"
+      ]
+    },
+    {
+      "title": "HPE boss says there's no AI bubble, just a possible shortage of bottomless money",
+      "source": "The Register",
+      "published": "Tue, 29 Dec 2026 14:47:00 +0000",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/29/hpe-boss-says-theres-no-ai-bubble-just-a-possible-shortage-of-bottomless-money/5317461",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Anthropic under fire for hoovering up metadata on Claude users",
+      "source": "The Register",
+      "published": "Mon, 28 Dec 2026 22:03:09 +0000",
+      "link": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+      "matched_keywords": [
+        "Anthropic"
+      ]
+    },
+    {
+      "title": "Hollywood-style cyberattacks became a reality in 2026, thanks to AI",
+      "source": "The Register",
+      "published": "Mon, 28 Dec 2026 14:01:00 +0000",
+      "link": "https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335",
       "matched_keywords": [
         "AI"
       ]
@@ -193,59 +258,12 @@
       ]
     },
     {
-      "title": "The missing middle of AI infrastructure",
-      "source": "The Register",
-      "published": "Tue, 22 Dec 2026 09:00:00 +0000",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/22/partner-content-the-missing-middle-of-ai-infrastructure/5317749",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Two more alleged ShinyHunters named while accusations fly of murder-for-hire plot against ex-Google threat hunter",
-      "source": "The Register",
-      "published": "Tue, 22 Dec 2026 00:02:45 +0000",
-      "link": "https://www.theregister.com/security/2026/12/22/two-more-alleged-shinyhunters-named-while-accusations-fly-of-murder-for-hire-plot-against-ex-google-threat-hunter/5318089",
-      "matched_keywords": [
-        "Google"
-      ]
-    },
-    {
-      "title": "Anthropic's AI-first language rattles suspicious programmers",
-      "source": "The Register",
-      "published": "Mon, 21 Dec 2026 22:07:38 +0000",
-      "link": "https://www.theregister.com/devops/2026/12/21/anthropics-ai-first-language-rattles-suspicious-programmers/5318058",
-      "matched_keywords": [
-        "AI",
-        "Anthropic"
-      ]
-    },
-    {
-      "title": "GPT-6.2 Cyber is really good at make-me-root exploit chains",
-      "source": "The Register",
-      "published": "Mon, 21 Dec 2026 21:18:51 +0000",
-      "link": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047",
+      "title": "40c3: Key Knowledge in Lockpicking",
+      "source": "Hackaday",
+      "published": "Wed, 30 Dec 2026 00:00:03 +0000",
+      "link": "https://hackaday.com/2026/12/29/40c3-key-knowledge-in-lockpicking/",
       "matched_keywords": [
         "model"
-      ]
-    },
-    {
-      "title": "OpenAI dangles experimental models in front of ROI-thirsty enterprises",
-      "source": "The Register",
-      "published": "Mon, 21 Dec 2026 19:22:25 +0000",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/21/openai-dangles-experimental-models-in-front-of-roi-thirsty-enterprises/5318017",
-      "matched_keywords": [
-        "GPU",
-        "OpenAI"
-      ]
-    },
-    {
-      "title": "Chip industry raking in cash ... for now, thanks to AI. But the future looks uncertain",
-      "source": "The Register",
-      "published": "Mon, 21 Dec 2026 16:31:00 +0000",
-      "link": "https://www.theregister.com/systems/2026/12/21/chip-industry-raking-in-cash-for-now-thanks-to-ai-but-the-future-looks-uncertain/5317945",
-      "matched_keywords": [
-        "AI"
       ]
     }
   ]
