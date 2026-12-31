@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T12:05:01.627841+00:00",
+  "last_updated": "2026-12-31T12:05:01.418175+00:00",
   "entries": [
     {
       "title": "2026 was the year that AI changed security forever",
@@ -71,6 +71,16 @@
       "link": "https://arstechnica.com/tech-policy/2026/11/shareholders-sue-intel-its-ceo-and-cfo-after-stock-drops-28-6-percent-in-one-day/",
       "matched_keywords": [
         "AI"
+      ]
+    },
+    {
+      "title": "Less power, less complexity, less latency: Lambda sings praise for CPO switching",
+      "source": "The Register",
+      "published": "Wed, 30 Dec 2026 13:11:00 +0000",
+      "link": "https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365",
+      "matched_keywords": [
+        "GPU",
+        "Nvidia"
       ]
     },
     {
@@ -209,61 +219,6 @@
       "link": "https://www.theregister.com/storage/2026/12/22/partner-content-memory-centric-design-helps-ai-data-centers-work-smarter-not-harder/5317244",
       "matched_keywords": [
         "AI"
-      ]
-    },
-    {
-      "title": "Why and how <span class=\"italic m-italic\">The Register</span> created new hardware benchmarks to test CPUs, laptops, and workstations for the AI age",
-      "source": "The Register",
-      "published": "Tue, 22 Dec 2026 15:00:00 +0000",
-      "link": "https://www.theregister.com/systems/2026/12/22/why-and-how-the-register-created-new-hardware-benchmarks-to-test-cpus-laptops-and-workstations-for-the-ai-age/5318029",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Italy probes Google and Microsoft over moving subscription goalposts",
-      "source": "The Register",
-      "published": "Tue, 22 Dec 2026 14:16:13 +0000",
-      "link": "https://www.theregister.com/saas/2026/12/22/italy-probes-google-and-microsoft-over-moving-subscription-goalposts/5318161",
-      "matched_keywords": [
-        "AI",
-        "Google"
-      ]
-    },
-    {
-      "title": "AI layoffs could deprive the UK of enough tax to pay all the bills",
-      "source": "The Register",
-      "published": "Tue, 22 Dec 2026 13:30:00 +0000",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/22/ai-layoffs-could-deprive-the-uk-of-enough-tax-to-pay-all-the-bills/5317982",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Apple wraps up another iPhone zero-day just in time for Christmas",
-      "source": "The Register",
-      "published": "Tue, 22 Dec 2026 12:18:08 +0000",
-      "link": "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126",
-      "matched_keywords": [
-        "OpenAI"
-      ]
-    },
-    {
-      "title": "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack",
-      "source": "The Register",
-      "published": "Tue, 22 Dec 2026 11:26:00 +0000",
-      "link": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "40c3: Key Knowledge in Lockpicking",
-      "source": "Hackaday",
-      "published": "Wed, 30 Dec 2026 00:00:03 +0000",
-      "link": "https://hackaday.com/2026/12/29/40c3-key-knowledge-in-lockpicking/",
-      "matched_keywords": [
-        "model"
       ]
     }
   ]
