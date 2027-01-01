@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T12:05:01.418175+00:00",
+  "last_updated": "2027-01-01T12:05:01.962272+00:00",
   "entries": [
     {
       "title": "2026 was the year that AI changed security forever",
@@ -69,6 +69,34 @@
       "source": "Ars Technica",
       "published": "Mon, 16 Nov 2026 20:37:47 +0000",
       "link": "https://arstechnica.com/tech-policy/2026/11/shareholders-sue-intel-its-ceo-and-cfo-after-stock-drops-28-6-percent-in-one-day/",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "The rise of the alt AI accelerators",
+      "source": "The Register",
+      "published": "Fri, 01 Jan 2027 09:14:00 +0000",
+      "link": "https://www.theregister.com/hpc/2027/01/01/the-rise-of-the-alt-ai-accelerators/5313280",
+      "matched_keywords": [
+        "AI",
+        "GPU"
+      ]
+    },
+    {
+      "title": "NSA names the crypto algos AI has weakened, ruins NYE plans everywhere",
+      "source": "The Register",
+      "published": "Thu, 31 Dec 2026 17:17:01 +0000",
+      "link": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "ManxOS steps onto the stage to honor the Isle of Man",
+      "source": "The Register",
+      "published": "Thu, 31 Dec 2026 16:30:00 +0000",
+      "link": "https://www.theregister.com/os-platforms/2026/12/31/manxos-steps-onto-the-stage-to-honor-the-isle-of-man/5318738",
       "matched_keywords": [
         "AI"
       ]
@@ -201,24 +229,6 @@
       "link": "https://www.theregister.com/systems/2026/12/23/nvidia-appoints-interim-crisis-team-for-the-next-time-something-goes-huang/5318310",
       "matched_keywords": [
         "Nvidia"
-      ]
-    },
-    {
-      "title": "If someone you love is freaking out about AI, have them read this article",
-      "source": "The Register",
-      "published": "Tue, 22 Dec 2026 22:48:00 +0000",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/22/if-someone-you-love-is-freaking-out-about-ai-have-them-read-this-article/5318208",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Memory-centric design helps AI data centers work smarter, not harder",
-      "source": "The Register",
-      "published": "Tue, 22 Dec 2026 16:00:00 +0000",
-      "link": "https://www.theregister.com/storage/2026/12/22/partner-content-memory-centric-design-helps-ai-data-centers-work-smarter-not-harder/5317244",
-      "matched_keywords": [
-        "AI"
       ]
     }
   ]
