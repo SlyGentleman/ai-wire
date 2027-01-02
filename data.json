@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T12:05:01.962272+00:00",
+  "last_updated": "2027-01-02T12:05:02.084921+00:00",
   "entries": [
     {
       "title": "2026 was the year that AI changed security forever",
@@ -71,6 +71,16 @@
       "link": "https://arstechnica.com/tech-policy/2026/11/shareholders-sue-intel-its-ceo-and-cfo-after-stock-drops-28-6-percent-in-one-day/",
       "matched_keywords": [
         "AI"
+      ]
+    },
+    {
+      "title": "As AI cranks up datacenter voltage, solid-state transformers take the strain",
+      "source": "The Register",
+      "published": "Sat, 02 Jan 2027 10:15:00 +0000",
+      "link": "https://www.theregister.com/on-prem/2027/01/02/as-ai-cranks-up-datacenter-voltage-solid-state-transformers-take-the-strain/5317741",
+      "matched_keywords": [
+        "AI",
+        "GPU"
       ]
     },
     {
@@ -210,25 +220,6 @@
       "link": "https://www.theregister.com/ai-and-ml/2026/12/24/what-is-recursive-self-improvement-rsi/5317844",
       "matched_keywords": [
         "AI"
-      ]
-    },
-    {
-      "title": "Developers share 3 ways to keep your AI agents from going rogue",
-      "source": "The Register",
-      "published": "Wed, 23 Dec 2026 22:18:13 +0000",
-      "link": "https://www.theregister.com/devops/2026/12/23/developers-share-3-ways-to-keep-your-ai-agents-from-going-rogue/5318331",
-      "matched_keywords": [
-        "AI",
-        "OpenAI"
-      ]
-    },
-    {
-      "title": "Nvidia appoints interim crisis team for the next time something goes Huang",
-      "source": "The Register",
-      "published": "Wed, 23 Dec 2026 18:29:19 +0000",
-      "link": "https://www.theregister.com/systems/2026/12/23/nvidia-appoints-interim-crisis-team-for-the-next-time-something-goes-huang/5318310",
-      "matched_keywords": [
-        "Nvidia"
       ]
     }
   ]
